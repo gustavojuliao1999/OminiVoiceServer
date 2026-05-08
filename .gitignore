@@ -1,0 +1,26 @@
+# Ambiente virtual
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Cache de áudios temporários (modelos de referência são commitados manualmente)
+cache_audios/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Backups / cópias
+server-Copy*.py
+
+# Editor
+.vscode/
+.idea/
+*.swp
